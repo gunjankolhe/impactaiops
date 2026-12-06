@@ -187,7 +187,7 @@ The platform includes an interactive **FinTech Chaos Simulation Deck** to demons
 - **SOC2 Type II**: Cryptographically verifiable immutable audit logs for all automated remediation.
 - **PCI-DSS v4.0 Requirement 3.4**: Zero raw cardholder PAN or CVV storage; in-memory redaction before model inference.
 - **OWASP Top 10 for LLMs**: Mitigates LLM01 (Prompt Injection), LLM02 (Sensitive Information Disclosure), and LLM08 (Excessive Agency).
-- **ISO/IEC 27001**: Non-repudiation guarantees via HMAC digital signatures.
+- **ISO/IEC 27001**: Non-repudiation guarantees via HMAC digital signatures..
 
 ---
 
